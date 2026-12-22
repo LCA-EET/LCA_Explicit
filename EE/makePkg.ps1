@@ -30,7 +30,7 @@ foreach($folder in $folders){
 
 Copy-Item -Path ($tp2Name + ".tp2") -Destination $modPath 
 Copy-Item -Path ("install.tph") -Destination $modPath 
-Copy-Item -Path ("functions.tph") -Destination $modPath 
+Copy-Item -Path ("F:/BGModding - LCA/Game/00783/LCA/EE/functions.tph") -Destination $modPath 
 Copy-Item -Path "Discord Server.url" -Destination ($modPath + "/Discord Server.url")
 Copy-Item -Path "Venmo.url" -Destination ($modPath + "/Venmo.url")
 Copy-Item -Path "PayPal.url" -Destination ($modPath + "/PayPal.url")

@@ -6,7 +6,11 @@
 * Gibberlings 3 Forum Post: https://www.gibberlings3.net/forums/topic/36832-announcing-love-conquers-all-lca-%E2%80%93-corwin-romance-mod-for-eet
 * Beamdog Forum Post: https://forums.beamdog.com/discussion/87688/announcing-love-conquers-all-lca-corwin-romance-mod-for-eet
 
-# v1.8u2, 2026-11-08
+# v1.8.1, 2026-12-21
+* Added a new intimate encounter to SoD.
+* The Windows version has been updated to utilize Weidu 251.
+
+# v1.8u3, 2026-11-23
 * Added Simplified Chinese language translation, courtesy of DiabloIORI.
 * Conforming changes for LCA v1.7.
 * Miscellaneous improvements.

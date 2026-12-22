@@ -1,13 +1,8 @@
-ACTION_IF (GAME_IS ~eet~) THEN BEGIN
-	OUTER_SET isEET = 1
-	PRINT @3  // ~Enhanced Edition Trilogy (EET) mod has been detected.~ 
-END ELSE BEGIN
-	OUTER_SET isEET = 0
-	PRINT @4  // ~Enhanced Edition Trilogy (EET) mod has NOT been detected.~ 
-END
-
 INCLUDE ~%MOD_FOLDER%/functions.tph~
 INCLUDE ~%MOD_FOLDER%/ogg/ogg.tph~
+
+OUTER_SET isEET = 0
+LAF xa_detectEET END
 
 ACTION_IF (isEET = 1) THEN BEGIN
 	INCLUDE ~%MOD_FOLDER%/sod/xasod.tph~

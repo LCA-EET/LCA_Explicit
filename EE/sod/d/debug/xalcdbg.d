@@ -13,6 +13,18 @@ APPEND ~XALCDBG~
 			StartCutScene("XAEXPL00")
 		~
 		EXIT
+		
+		IF ~~ THEN REPLY @102 
+		DO ~
+			TextScreen("xasoddm")
+		~
+		EXIT
+		
+		IF ~~ THEN REPLY @103 
+		DO ~
+			TextScreen("xasoddf")
+		~
+		EXIT
 	
 		IF ~~ THEN REPLY @0
 		GOTO 10
