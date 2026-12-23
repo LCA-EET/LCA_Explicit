@@ -1,0 +1,17 @@
+IF
+	Gender(Player1, MALE)
+	GlobalLT("XA_LCE_DreamTextScreen", "GLOBAL", 1)
+THEN
+	RESPONSE #100
+		SetGlobal("XA_LCE_DreamTextScreen", "GLOBAL", 1)
+		TextScreen("XASODDM")
+END
+
+IF
+	Gender(Player1, FEMALE)
+	GlobalLT("XA_LCE_DreamTextScreen", "GLOBAL", 1)
+THEN
+	RESPONSE #100
+		SetGlobal("XA_LCE_DreamTextScreen", "GLOBAL", 1)
+		TextScreen("XASODDF")
+END

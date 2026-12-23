@@ -7,7 +7,6 @@ $tp2Name = "LCA_Explicit"
 $modPath = $basePath + "/" + $tp2Name 
 $exePath = "setup-" + $tp2Name
 $folders = @(
-'2da',
 'bam',
 'bg2',
 'ogg',

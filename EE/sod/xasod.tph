@@ -8,7 +8,8 @@ ACTION_IF FILE_EXISTS_IN_GAME ~xalcdbg.dlg~ THEN BEGIN
 	COMPILE EVALUATE_BUFFER ~%MOD_FOLDER%/sod/d/debug~
 END
 
-EXTEND_TOP ~bd4300.bcs~ ~%MOD_FOLDER%/sod/baf/xabd4300.baf~
+EXTEND_TOP ~bd4300.bcs~ ~%MOD_FOLDER%/sod/ext/xabd4300.baf~
+EXTEND_TOP ~xatent2.bcs~ ~%MOD_FOLDER%/sod/ext/xatent2.baf~
 
 COPY_EXISTING ~bd4100.are~ ~override/xaexpl00.are~
 WRITE_ASCII 0x94 ~~ #8 // remove the area script
