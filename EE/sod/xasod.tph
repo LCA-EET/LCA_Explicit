@@ -11,6 +11,11 @@ END
 EXTEND_TOP ~bd4300.bcs~ ~%MOD_FOLDER%/sod/ext/xabd4300.baf~
 EXTEND_TOP ~xatent2.bcs~ ~%MOD_FOLDER%/sod/ext/xatent2.baf~
 
+//{ Dream Music
+	ADD_MUSIC xanpc	~%MOD_FOLDER%/sod/mus/xanpc.mus~
+	COPY ~%MOD_FOLDER%/sod/mus/xanpca.acm~ ~MUSIC/xanpc/xanpca.acm~
+//}
+
 COPY_EXISTING ~bd4100.are~ ~override/xaexpl00.are~
 WRITE_ASCII 0x94 ~~ #8 // remove the area script
 
@@ -55,12 +60,12 @@ COPY ~%MOD_FOLDER%/sod/2da/xasoddm.2da~ ~override~
 SET_2DA_ENTRY 3 2 2 RESOLVE_STR_REF(@1005)
 SET_2DA_ENTRY 4 2 2 RESOLVE_STR_REF(@1005)
 SET_2DA_ENTRY 5 2 2 RESOLVE_STR_REF(@1005)
-SET_2DA_ENTRY 9 1 1 IDS_OF_SYMBOL(SONGLIST ~BD100X~)
+SET_2DA_ENTRY 9 1 1 xanpc
 
 COPY ~%MOD_FOLDER%/sod/2da/xasoddf.2da~ ~override~
 SET_2DA_ENTRY 3 2 2 RESOLVE_STR_REF(@1006)
 SET_2DA_ENTRY 4 2 2 RESOLVE_STR_REF(@1006)
 SET_2DA_ENTRY 5 2 2 RESOLVE_STR_REF(@1006)
-SET_2DA_ENTRY 9 1 1 IDS_OF_SYMBOL(SONGLIST ~BD100X~)
+SET_2DA_ENTRY 9 1 1 xanpc
 
 COPY ~%MOD_FOLDER%/sod/mos~ ~override~
